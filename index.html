@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Охота — мир дикой природы и традиций</title>
+    <style>
+        :root {
+            --primary: #2c5e2a;       /* тёмно-зелёный */
+            --secondary: #a85d00;     /* коричнево-рыжий */
+            --bg: #f5f0e6;           /* бежевый фон */
+            --text: #333;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), #1a3b1b);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0 0 0.5rem 0;
+            font-size: 2.5rem;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .section-title {
+            border-left: 5px solid var(--secondary);
+            padding-left: 1rem;
+            color: var(--primary);
+            margin-top: 3rem;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            padding: 1.5rem;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        footer {
+            background: #111;
+            color: #ccc;
+            padding: 1.5rem;
+            text-align: center;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Охота</h1>
+        <p>Традиции, природа, мастерство</p>
+        <nav>
+            <ul>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#gear">Снаряжение</a></li>
+                <li><a href="#rules">Правила</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2 class="section-title">О проекте</h2>
+            <p>Этот сайт посвящён культуре и традициям охоты, безопасному обращению с оружием, выбору снаряжения и уважению к природе. Мы стремимся делиться знаниями и опытом, чтобы охота оставалась ответственным и осознанным занятием.</p>
+        </section>
+
+        <section id="gear">
+            <h2 class="section-title">Снаряжение для охоты</h2>
+            <div class="cards">
+                <div class="card">
+                    
+                    <h3>Оружие</h3>
+					
+
+
+
+                    <p>Выбор ружья зависит от вида дичи и условий охоты. Важно учитывать калибр, вес и удобство.</p>
+                </div>
+                <div class="card">
+                    
+                    <h3>Одежда и обувь</h3>
+                    <p>Маскировочные костюмы, термобельё и непромокаемая обувь — основа комфорта в лесу.</p>
+                </div>
+                <div class="card">
+                    
+                    <h3>Оптика и приборы</h3>
+                    <p>Бинокли, прицелы и тепловизоры помогают точно определить местоположение дичи.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="rules">
+            <h2 class="section-title">Правила и безопасность</h2>
+            <p>Охота требует строгого соблюдения законодательства и мер безопасности. Всегда проверяйте разрешительные документы, соблюдайте дистанцию и никогда не стреляйте по неясным целям. Уважайте природу и других охотников.</p>
+        </section>
+
+        <section id="contact">
+            <h2 class="section-title">Контакты</h2>
+            <p>Пишите нам: <a href="ohotnichyvrusskihkrayah280326@gmail.com">info@hunting-site.ru</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Охота — традиции и современность. Все права защищены.</p>
+    </footer>
+
+</body>
+</html>
+
